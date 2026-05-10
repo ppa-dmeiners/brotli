@@ -1,3 +1,9 @@
+brotli (1.2.0-3build1+ubuntu24.04.1+deb.meiners.net+2) noble; urgency=medium
+
+  * build against nginx 1.30.0
+
+ -- David Meiners <david@meiners.net>  Thu, 07 May 2026 23:51:46 +0000
+
 brotli (1.2.0-3build1) resolute; urgency=medium
 
   * No-change rebuild to drop Python 3.13 bits.
